@@ -1,3 +1,5 @@
+<img alt="TysirAI logo" src="https://raw.githubusercontent.com/tysirai/.github/main/profile/logo.svg" width="72">
+
 ## TysirAI
 
 **One framework from research to deployment.** Uniform datasets, fair protocols, old and new models (including VLMs) compared under one protocol, and leaderboards built from predictions.
