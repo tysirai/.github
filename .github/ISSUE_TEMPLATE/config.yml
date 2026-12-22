@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Security vulnerability
+    url: https://github.com/tysirai/tysirai/security/advisories/new
+    about: Report vulnerabilities privately, never in a public issue. See SECURITY.md.
   - name: Framework issues
     url: https://github.com/tysirai/tysirai/issues/new/choose
-    about: Bugs and requests about the tysirai package go to the framework repository.
+    about: Bugs and requests about the tysirai package (not vulnerabilities) go to the framework repository.
   - name: Website
     url: https://tysirai.com
     about: Project overview and documentation.
