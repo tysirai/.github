@@ -1,0 +1,15 @@
+name: Issue
+description: A problem or a request about this repository.
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is wrong or what is needed, in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Links, file names, steps to reproduce or the change you propose.
