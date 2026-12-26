@@ -11,6 +11,6 @@
 - Models, datasets and Spaces: [huggingface.co/tysirai](https://huggingface.co/tysirai)
 - Website and documentation: [tysirai.com](https://tysirai.com)
 
-Topics covered so far: scene text recognition, age estimation, face analysis, chest X-ray, medical visual question answering and histopathology.
+Topics covered so far: scene text recognition, age estimation, face analysis, chest X-ray, medical visual question answering, histopathology, retina and brain MRI.
 
 Code is released under the Apache License 2.0.
